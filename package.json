@@ -1,0 +1,68 @@
+{
+  "name": "quick-boilerplate-smith",
+  "displayName": "Quick Boilerplate & Snippet Smith",
+  "description": "Instant zero-build HTML5 + Tailwind starters, accessible modals/navbars, fetch helpers, README generator, and code snippets. Free & zero dependencies.",
+  "version": "1.0.0",
+  "publisher": "kadammahesh1804-creator",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets",
+    "Other"
+  ],
+  "keywords": [
+    "html5",
+    "tailwind",
+    "boilerplate",
+    "snippets",
+    "readme",
+    "frontend",
+    "free"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kadammahesh1804-creator/vscode-quick-boilerplate-smith.git"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onCommand:boilerplateSmith.pickTemplate",
+    "onCommand:boilerplateSmith.insertHtmlTailwind",
+    "onCommand:boilerplateSmith.createReadme"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "boilerplateSmith.pickTemplate",
+        "title": "Boilerplate Smith: Pick Template..."
+      },
+      {
+        "command": "boilerplateSmith.insertHtmlTailwind",
+        "title": "Boilerplate Smith: Insert HTML5 + Tailwind Starter"
+      },
+      {
+        "command": "boilerplateSmith.createReadme",
+        "title": "Boilerplate Smith: Generate README.md in Workspace"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "boilerplateSmith.pickTemplate",
+        "key": "ctrl+alt+b",
+        "mac": "cmd+alt+b",
+        "when": "editorTextFocus"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "html",
+        "path": "./snippets/web.json"
+      },
+      {
+        "language": "javascript",
+        "path": "./snippets/web.json"
+      }
+    ]
+  }
+}

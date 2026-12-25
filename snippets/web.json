@@ -1,0 +1,62 @@
+{
+  "HTML5 + Tailwind Starter": {
+    "prefix": "html5tw",
+    "body": [
+      "<!DOCTYPE html>",
+      "<html lang=\"en\">",
+      "<head>",
+      "  <meta charset=\"UTF-8\" />",
+      "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+      "  <title>${1:Document}</title>",
+      "  <script src=\"https://cdn.tailwindcss.com\"></script>",
+      "</head>",
+      "<body class=\"bg-white text-neutral-900 antialiased min-h-screen\">",
+      "  <main class=\"max-w-5xl mx-auto px-4 py-12\">",
+      "    $0",
+      "  </main>",
+      "</body>",
+      "</html>"
+    ],
+    "description": "Zero-build HTML5 + Tailwind CSS CDN starter"
+  },
+  "Tailwind Minimal Card": {
+    "prefix": "twcard",
+    "body": [
+      "<article class=\"border border-neutral-200 dark:border-neutral-800 rounded-lg p-5 bg-white dark:bg-neutral-900\">",
+      "  <h3 class=\"text-lg font-semibold tracking-tight\">${1:Card Title}</h3>",
+      "  <p class=\"mt-2 text-sm text-neutral-600 dark:text-neutral-400\">${2:Short summary text.}</p>",
+      "</article>"
+    ],
+    "description": "Clean Swiss card component"
+  },
+  "Accessible Primary Button": {
+    "prefix": "twbtn",
+    "body": [
+      "<button type=\"button\" class=\"px-4 py-2 text-sm font-medium bg-blue-600 hover:bg-blue-700 text-white rounded focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 transition-colors\">",
+      "  ${1:Action}",
+      "</button>"
+    ],
+    "description": "Accessible Tailwind primary button"
+  },
+  "Safe Fetch JSON": {
+    "prefix": "jsfetch",
+    "body": [
+      "async function fetchJson(url) {",
+      "  const res = await fetch(url);",
+      "  if (!res.ok) throw new Error(`HTTP \\${res.status}`);",
+      "  return res.json();",
+      "}"
+    ],
+    "description": "Simple async fetch() JSON helper"
+  },
+  "Safe localStorage JSON": {
+    "prefix": "jsls",
+    "body": [
+      "const saved = (() => {",
+      "  try { return JSON.parse(localStorage.getItem('${1:key}') || '${2:[]}'); }",
+      "  catch { return ${2:[]}; }",
+      "})();"
+    ],
+    "description": "Try/catch wrapped localStorage JSON read"
+  }
+}
